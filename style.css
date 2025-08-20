@@ -1,0 +1,142 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  font-family: sans-serif;
+  line-height: 1.4;
+}
+
+.course {
+  position: relative;
+  border: 4px solid #000;
+  width: 770px;
+  padding: 20px;
+  border-radius: 4px;
+  margin: 20px auto 0px;
+  height: auto;
+}
+.course-sale {
+  position: absolute;
+  background-color: #e21b1b;
+  color: #fff;
+  padding: 5px 10px;
+  text-align: center;
+  top: -10px;
+  left: -30px;
+  rotate: -30deg;
+  border-radius: 3px;
+  letter-spacing: 3px;
+}
+.course-title {
+  text-align: center;
+  font-size: 22px;
+  color: #0039fe;
+  border: #0039fe solid 2px;
+  text-transform: Uppercase;
+  margin-top: 0px;
+  padding: 10px 0px;
+  width: 100%;
+}
+.course-ing {
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+.course-price {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+.course-description {
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #808080;
+  margin-bottom: 5px;
+}
+.course-link:link,
+.course-link:visited {
+  color: #000;
+}
+
+.course-link:hover,
+.course-link:active {
+  text-decoration: none;
+}
+.course-roadmap-title {
+  margin: 20px 0 5px;
+}
+.course-roadmap-item {
+  border: 3px solid black;
+  border-radius: 3px;
+  padding: 5px 10px;
+  display: inline;
+}
+.course-roadmap-html {
+  border-color: aquamarine;
+}
+.course-roadmap-css {
+  border-color: rgb(0, 11, 225);
+}
+.course-roadmap-js {
+  border-color: rgb(118, 0, 209);
+}
+.course-list-title {
+  text-transform: capitalize;
+  font-size: 16px;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+.course-list {
+  margin-left: 20px;
+  margin-bottom: 20px;
+  list-style: square;
+}
+.course-putton {
+  color: #fff;
+  background-color: #0039fe;
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+  border-radius: 4px;
+  width: 750px;
+}
+.course-putton:hover {
+  background-color: #4777ff;
+}
+/* float */
+.course-float {
+  /* width: 240px; */
+  float: left;
+}
+.course-body::after {
+  content: "";
+  clear: both;
+  display: block;
+}
+.course-putton {
+  width: 100%;
+}
+.course-ing {
+  width: 100%;
+  height: auto;
+}
+.course-float:first-child {
+  padding-right: 30px;
+}
+.course-ing {
+  margin-bottom: 0;
+}
+/* grid */
+article {
+  display: grid;
+  grid-template-columns: 240px 1fr 1fr;
+  column-gap: 30px;
+  row-gap: 20px;
+}
+.course-title,
+.course-putton {
+  grid-column: 1/-1;
+}
